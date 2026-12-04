@@ -1,0 +1,12 @@
+key,layer,level_1,level_2,level_3,share_of_leads,share_of_ad_spend,posts
+meta,Meta,Brand,Marketing,Online,0.272277227723,0.445632798574,week7
+google,Google,Brand,Marketing,Online,0.217821782178,0.436720142602,week7
+web,Website,Brand,Marketing,Online,0.133663366337,0,week7
+call_ads,Google call ads,Brand,Marketing,Offline,0.0544554455446,0.117647058824,biz
+call_site,Website number,Brand,Marketing,Offline,0.0594059405941,0,biz
+call_main,Main line,Brand,Marketing,Offline,0.029702970297,0,biz
+events,Events,Brand,Marketing,Offline,0.0217821782178,0,event
+list,List,Brand,Marketing,Offline,0.0326732673267,0,sched
+sales,Sales,Brand,Sales,,0.0445544554455,0,biz
+znaa,zNAA,Brand,zNAA,,0.0445544554455,0,week7
+nb,Non-Brand,Non-Brand,,,0.0891089108911,0,week7

@@ -1,0 +1,2 @@
+# The workbook scripts need openpyxl; check_workbook.py also needs LibreOffice (soffice) to recalculate. Python 3.9 or later.
+openpyxl>=3.0

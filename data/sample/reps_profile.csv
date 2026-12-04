@@ -1,0 +1,9 @@
+rep,lead_to_submission_vs_team,submission_to_closed_won_vs_team,lead_to_closed_won_vs_team,note
+Rep A,1.36,1.0,1.36,"How the sample was made. In your own data this is what SOAR measures, not an input."
+Rep B,1.0,1.15,1.15,"How the sample was made. In your own data this is what SOAR measures, not an input."
+Rep C,1.18,0.8615,1.0166,"How the sample was made. In your own data this is what SOAR measures, not an input."
+Rep D,0.82,1.15,0.943,"How the sample was made. In your own data this is what SOAR measures, not an input."
+Rep E,1.27,0.731,0.9284,"How the sample was made. In your own data this is what SOAR measures, not an input."
+Rep F,0.73,1.15,0.8395,"How the sample was made. In your own data this is what SOAR measures, not an input."
+Rep G,1.0,0.82,0.82,"How the sample was made. In your own data this is what SOAR measures, not an input."
+Rep H,0.76,1.0,0.76,"How the sample was made. In your own data this is what SOAR measures, not an input."

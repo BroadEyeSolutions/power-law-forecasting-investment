@@ -72,7 +72,7 @@ inputs = [('Total spend for the year', 'total_spend', USD, 'TotalSpend', 'Everyt
           ('Of which paid by invoice (not set by day)', 'invoiced_spend', USD, 'InvoicedSpend', 'Events, lists and anything else billed, not spent by the day. Stays out of the daily grid.'),
           (None, None, None, None, None),
           ('Leads', 'leads', NUM, 'Leads', 'Counted on the day each lead is created.'),
-          ('Submissions', 'submissions', NUM, 'Subs', 'Counted on the day the application is signed (the SQO).'),
+          ('Submissions', 'submissions', NUM, 'Subs', 'Counted on the day the application is submitted (the SQL).'),
           ('Approvals (or closed won)', 'approvals', NUM, 'Appr', 'Counted on the day risk approves it (the RQO).')]
 r = 4
 for lab, key, fmt, nm, why in inputs:

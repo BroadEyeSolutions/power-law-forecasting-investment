@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Checks workbook/Forecasting-Investment_Workbook.xlsx against the article's numbers (expected/article_numbers.csv).
 It recalculates the workbook with LibreOffice (soffice, headless), reads every checked cell, and then repeats with every input
-doubled to check that every number scales with the inputs.  Run:  python3 check_workbook.py   (needs openpyxl and LibreOffice)"""
+doubled to check that every number scales with the inputs, and checks the SOAR tab against the same math done from the 2026 people's book.  Run:  python3 check_workbook.py   (needs openpyxl and LibreOffice)"""
 import csv, os, shutil, subprocess, sys, tempfile
 from openpyxl import load_workbook
 ROOT = os.path.dirname(os.path.abspath(__file__)); WB = os.path.join(ROOT, 'workbook', 'Forecasting-Investment_Workbook.xlsx')
@@ -86,5 +86,26 @@ print('2026 year, marketing side:', {k: round(x, 2) for k, x in tm.items()}, '| 
 for name, t in (('marketing', tm), ('sales', ts)):
     print(f'   {name}: lead to submission {t["submissions"] / t["leads"]:.2%}, submission to won {t["closed_won"] / t["submissions"]:.2%}, cost per lead ${t["spend"] / t["leads"]:,.2f}, cost per won ${t["spend"] / t["closed_won"]:,.2f}')
 fails += tm != ts
+# SOAR (the 2026 people's book): the workbook's SOAR tab against the same math done here from reps_layers_2026.csv
+RLc = [r for r in csv.DictReader(open(os.path.join(ROOT, 'data', 'sample', 'reps_layers_2026.csv'))) if r['rep'].startswith('Rep ')]
+fl, gl = {}, {}
+for r in RLc:
+    for d_, k in ((fl, r['layer']), (gl, (r['rep'], r['layer']))):
+        a_ = d_.setdefault(k, [0, 0]); a_[0] += int(r['leads']); a_[1] += int(r['closed_won'])
+reps_ = sorted({r['rep'] for r in RLc})
+want = {}
+for rep in reps_:
+    e_ = sum(v[0] * fl[k][1] / fl[k][0] for (p_, k), v in gl.items() if p_ == rep); w_ = sum(v[1] for (p_, k), v in gl.items() if p_ == rep)
+    want[rep] = (e_, w_ - e_, (w_ - e_) / e_)
+so = wb['SOAR']; got = {}
+for row in so.iter_rows(min_row=1, max_row=so.max_row):
+    if row[0].value in want and isinstance(row[6].value, (int, float)) and isinstance(row[4].value, (int, float)) and row[1].value and row[8].value:
+        got[row[0].value] = (row[4].value, row[5].value, row[6].value)
+off = [rep for rep in want if rep not in got or any(abs(a - b) > 1e-9 for a, b in zip(got[rep], want[rep]))]
+chk = [row[4].value for row in so.iter_rows() if row[0].value and str(row[0].value).startswith('Check')]
+if any(abs(c or 0) > 1e-6 for c in chk): off.append('expected does not add up to the floor')
+print('SOAR tab = the same math from reps_layers_2026.csv:', 'ok' if not off else f'OFF {off}', '|', ', '.join(f'{r} {want[r][2]:+.1%}' for r in reps_))
+fails += len(off)
+
 print(f'{fails} problems')
 sys.exit(1 if fails else 0)

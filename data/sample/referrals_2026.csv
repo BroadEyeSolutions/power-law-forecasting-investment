@@ -72,11 +72,11 @@ week,week_start,rep,team,role,referrals_brought_in,worked_by,submissions,approva
 2,2026-01-03,CS4-5,CS4,Customer service,1,Own team,0,0
 2,2026-01-03,CS4-6,CS4,Customer service,0,Own team,0,0
 2,2026-01-03,CS5-1,CS5,Customer service,1,Own team,0,0
-2,2026-01-03,CS5-2,CS5,Customer service,1,Own team,1,1
+2,2026-01-03,CS5-2,CS5,Customer service,1,Own team,0,0
 2,2026-01-03,CS5-3,CS5,Customer service,0,Own team,0,0
 2,2026-01-03,CS5-4,CS5,Customer service,0,Own team,0,0
 2,2026-01-03,CS5-5,CS5,Customer service,0,Own team,0,0
-2,2026-01-03,CS5-6,CS5,Customer service,1,Own team,0,0
+2,2026-01-03,CS5-6,CS5,Customer service,1,Own team,1,1
 2,2026-01-03,P1-1,P1,Partnership,0,Sales,0,0
 2,2026-01-03,P1-2,P1,Partnership,0,Sales,0,0
 2,2026-01-03,P1-3,P1,Partnership,0,Sales,0,0
@@ -98,15 +98,15 @@ week,week_start,rep,team,role,referrals_brought_in,worked_by,submissions,approva
 3,2026-01-10,CS1-1,CS1,Customer service,1,Own team,0,0
 3,2026-01-10,CS1-2,CS1,Customer service,0,Own team,0,0
 3,2026-01-10,CS1-3,CS1,Customer service,0,Own team,0,0
-3,2026-01-10,CS1-4,CS1,Customer service,1,Own team,1,2
+3,2026-01-10,CS1-4,CS1,Customer service,1,Own team,0,0
 3,2026-01-10,CS1-5,CS1,Customer service,0,Own team,0,0
 3,2026-01-10,CS1-6,CS1,Customer service,0,Own team,0,0
 3,2026-01-10,CS2-1,CS2,Customer service,0,Own team,0,0
 3,2026-01-10,CS2-2,CS2,Customer service,0,Own team,0,0
-3,2026-01-10,CS2-3,CS2,Customer service,2,Own team,0,0
+3,2026-01-10,CS2-3,CS2,Customer service,2,Own team,1,1
 3,2026-01-10,CS2-4,CS2,Customer service,0,Own team,0,0
 3,2026-01-10,CS2-5,CS2,Customer service,0,Own team,0,0
-3,2026-01-10,CS2-6,CS2,Customer service,0,Own team,0,0
+3,2026-01-10,CS2-6,CS2,Customer service,0,Own team,0,1
 3,2026-01-10,CS3-1,CS3,Customer service,1,Own team,0,0
 3,2026-01-10,CS3-2,CS3,Customer service,0,Own team,0,0
 3,2026-01-10,CS3-3,CS3,Customer service,0,Own team,0,0
@@ -168,11 +168,11 @@ week,week_start,rep,team,role,referrals_brought_in,worked_by,submissions,approva
 4,2026-01-17,CS4-5,CS4,Customer service,0,Own team,0,0
 4,2026-01-17,CS4-6,CS4,Customer service,0,Own team,0,0
 4,2026-01-17,CS5-1,CS5,Customer service,0,Own team,0,0
-4,2026-01-17,CS5-2,CS5,Customer service,2,Own team,0,1
+4,2026-01-17,CS5-2,CS5,Customer service,2,Own team,0,0
 4,2026-01-17,CS5-3,CS5,Customer service,0,Own team,0,0
 4,2026-01-17,CS5-4,CS5,Customer service,0,Own team,0,0
 4,2026-01-17,CS5-5,CS5,Customer service,0,Own team,0,0
-4,2026-01-17,CS5-6,CS5,Customer service,0,Own team,0,0
+4,2026-01-17,CS5-6,CS5,Customer service,0,Own team,0,1
 4,2026-01-17,P1-1,P1,Partnership,0,Sales,0,0
 4,2026-01-17,P1-2,P1,Partnership,0,Sales,0,0
 4,2026-01-17,P1-3,P1,Partnership,1,Sales,0,0
@@ -242,11 +242,11 @@ week,week_start,rep,team,role,referrals_brought_in,worked_by,submissions,approva
 6,2026-01-31,CS1-1,CS1,Customer service,0,Own team,0,0
 6,2026-01-31,CS1-2,CS1,Customer service,0,Own team,0,0
 6,2026-01-31,CS1-3,CS1,Customer service,0,Own team,0,0
-6,2026-01-31,CS1-4,CS1,Customer service,1,Own team,1,0
+6,2026-01-31,CS1-4,CS1,Customer service,1,Own team,0,0
 6,2026-01-31,CS1-5,CS1,Customer service,0,Own team,0,0
 6,2026-01-31,CS1-6,CS1,Customer service,0,Own team,0,0
 6,2026-01-31,CS2-1,CS2,Customer service,0,Own team,0,0
-6,2026-01-31,CS2-2,CS2,Customer service,1,Own team,0,0
+6,2026-01-31,CS2-2,CS2,Customer service,1,Own team,1,0
 6,2026-01-31,CS2-3,CS2,Customer service,0,Own team,0,0
 6,2026-01-31,CS2-4,CS2,Customer service,0,Own team,0,0
 6,2026-01-31,CS2-5,CS2,Customer service,0,Own team,0,0
@@ -407,10 +407,10 @@ week,week_start,rep,team,role,referrals_brought_in,worked_by,submissions,approva
 9,2026-02-21,CS4-4,CS4,Customer service,0,Own team,0,0
 9,2026-02-21,CS4-5,CS4,Customer service,0,Own team,0,0
 9,2026-02-21,CS4-6,CS4,Customer service,0,Own team,0,0
-9,2026-02-21,CS5-1,CS5,Customer service,0,Own team,0,1
+9,2026-02-21,CS5-1,CS5,Customer service,0,Own team,0,0
 9,2026-02-21,CS5-2,CS5,Customer service,0,Own team,0,0
 9,2026-02-21,CS5-3,CS5,Customer service,0,Own team,0,0
-9,2026-02-21,CS5-4,CS5,Customer service,0,Own team,0,1
+9,2026-02-21,CS5-4,CS5,Customer service,0,Own team,0,2
 9,2026-02-21,CS5-5,CS5,Customer service,0,Own team,0,0
 9,2026-02-21,CS5-6,CS5,Customer service,0,Own team,0,0
 9,2026-02-21,P1-1,P1,Partnership,0,Sales,0,0
@@ -492,7 +492,7 @@ week,week_start,rep,team,role,referrals_brought_in,worked_by,submissions,approva
 11,2026-03-07,CS2-5,CS2,Customer service,0,Own team,0,0
 11,2026-03-07,CS2-6,CS2,Customer service,0,Own team,0,0
 11,2026-03-07,CS3-1,CS3,Customer service,0,Own team,0,0
-11,2026-03-07,CS3-2,CS3,Customer service,1,Own team,0,0
+11,2026-03-07,CS3-2,CS3,Customer service,1,Own team,1,0
 11,2026-03-07,CS3-3,CS3,Customer service,0,Own team,0,0
 11,2026-03-07,CS3-4,CS3,Customer service,1,Own team,0,0
 11,2026-03-07,CS3-5,CS3,Customer service,0,Own team,0,0
@@ -530,7 +530,7 @@ week,week_start,rep,team,role,referrals_brought_in,worked_by,submissions,approva
 12,2026-03-14,CS1-1,CS1,Customer service,0,Own team,0,0
 12,2026-03-14,CS1-2,CS1,Customer service,0,Own team,0,0
 12,2026-03-14,CS1-3,CS1,Customer service,0,Own team,0,0
-12,2026-03-14,CS1-4,CS1,Customer service,1,Own team,0,0
+12,2026-03-14,CS1-4,CS1,Customer service,1,Own team,1,0
 12,2026-03-14,CS1-5,CS1,Customer service,1,Own team,0,0
 12,2026-03-14,CS1-6,CS1,Customer service,0,Own team,0,0
 12,2026-03-14,CS2-1,CS2,Customer service,1,Own team,0,0
@@ -577,7 +577,7 @@ week,week_start,rep,team,role,referrals_brought_in,worked_by,submissions,approva
 12,2026-03-14,P3-6,P3,Partnership,0,Sales,0,0
 13,2026-03-21,CS1-1,CS1,Customer service,0,Own team,0,0
 13,2026-03-21,CS1-2,CS1,Customer service,0,Own team,0,0
-13,2026-03-21,CS1-3,CS1,Customer service,1,Own team,1,0
+13,2026-03-21,CS1-3,CS1,Customer service,1,Own team,2,0
 13,2026-03-21,CS1-4,CS1,Customer service,1,Own team,0,0
 13,2026-03-21,CS1-5,CS1,Customer service,0,Own team,0,0
 13,2026-03-21,CS1-6,CS1,Customer service,0,Own team,0,0
@@ -623,10 +623,10 @@ week,week_start,rep,team,role,referrals_brought_in,worked_by,submissions,approva
 13,2026-03-21,P3-4,P3,Partnership,1,Sales,0,0
 13,2026-03-21,P3-5,P3,Partnership,0,Sales,0,0
 13,2026-03-21,P3-6,P3,Partnership,0,Sales,0,0
-14,2026-03-28,CS1-1,CS1,Customer service,1,Own team,1,0
+14,2026-03-28,CS1-1,CS1,Customer service,1,Own team,0,0
 14,2026-03-28,CS1-2,CS1,Customer service,0,Own team,0,0
 14,2026-03-28,CS1-3,CS1,Customer service,0,Own team,0,0
-14,2026-03-28,CS1-4,CS1,Customer service,1,Own team,0,0
+14,2026-03-28,CS1-4,CS1,Customer service,1,Own team,1,1
 14,2026-03-28,CS1-5,CS1,Customer service,1,Own team,0,0
 14,2026-03-28,CS1-6,CS1,Customer service,0,Own team,0,0
 14,2026-03-28,CS2-1,CS2,Customer service,0,Own team,0,0
@@ -673,7 +673,7 @@ week,week_start,rep,team,role,referrals_brought_in,worked_by,submissions,approva
 14,2026-03-28,P3-6,P3,Partnership,0,Sales,0,0
 15,2026-04-04,CS1-1,CS1,Customer service,0,Own team,0,0
 15,2026-04-04,CS1-2,CS1,Customer service,0,Own team,0,0
-15,2026-04-04,CS1-3,CS1,Customer service,0,Own team,0,0
+15,2026-04-04,CS1-3,CS1,Customer service,0,Own team,0,1
 15,2026-04-04,CS1-4,CS1,Customer service,0,Own team,0,0
 15,2026-04-04,CS1-5,CS1,Customer service,0,Own team,0,0
 15,2026-04-04,CS1-6,CS1,Customer service,0,Own team,0,0
@@ -731,10 +731,10 @@ week,week_start,rep,team,role,referrals_brought_in,worked_by,submissions,approva
 16,2026-04-11,CS2-4,CS2,Customer service,0,Own team,0,0
 16,2026-04-11,CS2-5,CS2,Customer service,0,Own team,0,0
 16,2026-04-11,CS2-6,CS2,Customer service,0,Own team,0,0
-16,2026-04-11,CS3-1,CS3,Customer service,1,Own team,1,0
+16,2026-04-11,CS3-1,CS3,Customer service,1,Own team,0,0
 16,2026-04-11,CS3-2,CS3,Customer service,0,Own team,0,0
 16,2026-04-11,CS3-3,CS3,Customer service,0,Own team,0,0
-16,2026-04-11,CS3-4,CS3,Customer service,1,Own team,1,0
+16,2026-04-11,CS3-4,CS3,Customer service,1,Own team,2,0
 16,2026-04-11,CS3-5,CS3,Customer service,0,Own team,0,2
 16,2026-04-11,CS3-6,CS3,Customer service,0,Own team,0,0
 16,2026-04-11,CS4-1,CS4,Customer service,1,Own team,0,0
@@ -768,7 +768,7 @@ week,week_start,rep,team,role,referrals_brought_in,worked_by,submissions,approva
 16,2026-04-11,P3-5,P3,Partnership,0,Sales,0,0
 16,2026-04-11,P3-6,P3,Partnership,0,Sales,0,0
 17,2026-04-18,CS1-1,CS1,Customer service,0,Own team,0,0
-17,2026-04-18,CS1-2,CS1,Customer service,1,Own team,0,0
+17,2026-04-18,CS1-2,CS1,Customer service,1,Own team,1,0
 17,2026-04-18,CS1-3,CS1,Customer service,0,Own team,0,0
 17,2026-04-18,CS1-4,CS1,Customer service,1,Own team,1,1
 17,2026-04-18,CS1-5,CS1,Customer service,0,Own team,0,0
@@ -779,20 +779,20 @@ week,week_start,rep,team,role,referrals_brought_in,worked_by,submissions,approva
 17,2026-04-18,CS2-4,CS2,Customer service,0,Own team,0,0
 17,2026-04-18,CS2-5,CS2,Customer service,0,Own team,0,0
 17,2026-04-18,CS2-6,CS2,Customer service,0,Own team,0,0
-17,2026-04-18,CS3-1,CS3,Customer service,0,Own team,0,1
+17,2026-04-18,CS3-1,CS3,Customer service,0,Own team,0,0
 17,2026-04-18,CS3-2,CS3,Customer service,0,Own team,0,0
 17,2026-04-18,CS3-3,CS3,Customer service,1,Own team,0,0
-17,2026-04-18,CS3-4,CS3,Customer service,0,Own team,0,0
+17,2026-04-18,CS3-4,CS3,Customer service,0,Own team,0,1
 17,2026-04-18,CS3-5,CS3,Customer service,0,Own team,0,0
 17,2026-04-18,CS3-6,CS3,Customer service,0,Own team,0,0
-17,2026-04-18,CS4-1,CS4,Customer service,1,Own team,1,0
+17,2026-04-18,CS4-1,CS4,Customer service,1,Own team,0,0
 17,2026-04-18,CS4-2,CS4,Customer service,0,Own team,0,0
 17,2026-04-18,CS4-3,CS4,Customer service,0,Own team,0,0
 17,2026-04-18,CS4-4,CS4,Customer service,0,Own team,0,0
 17,2026-04-18,CS4-5,CS4,Customer service,0,Own team,0,0
 17,2026-04-18,CS4-6,CS4,Customer service,0,Own team,0,0
 17,2026-04-18,CS5-1,CS5,Customer service,0,Own team,0,0
-17,2026-04-18,CS5-2,CS5,Customer service,1,Own team,0,0
+17,2026-04-18,CS5-2,CS5,Customer service,1,Own team,1,0
 17,2026-04-18,CS5-3,CS5,Customer service,1,Own team,0,0
 17,2026-04-18,CS5-4,CS5,Customer service,0,Own team,0,0
 17,2026-04-18,CS5-5,CS5,Customer service,0,Own team,0,0
@@ -815,8 +815,8 @@ week,week_start,rep,team,role,referrals_brought_in,worked_by,submissions,approva
 17,2026-04-18,P3-4,P3,Partnership,0,Sales,0,0
 17,2026-04-18,P3-5,P3,Partnership,0,Sales,0,0
 17,2026-04-18,P3-6,P3,Partnership,1,Sales,0,0
-18,2026-04-25,CS1-1,CS1,Customer service,2,Own team,1,0
-18,2026-04-25,CS1-2,CS1,Customer service,1,Own team,0,0
+18,2026-04-25,CS1-1,CS1,Customer service,2,Own team,0,0
+18,2026-04-25,CS1-2,CS1,Customer service,1,Own team,1,0
 18,2026-04-25,CS1-3,CS1,Customer service,1,Own team,0,0
 18,2026-04-25,CS1-4,CS1,Customer service,2,Own team,0,0
 18,2026-04-25,CS1-5,CS1,Customer service,0,Own team,0,0
@@ -866,8 +866,8 @@ week,week_start,rep,team,role,referrals_brought_in,worked_by,submissions,approva
 19,2026-05-02,CS1-1,CS1,Customer service,0,Own team,0,0
 19,2026-05-02,CS1-2,CS1,Customer service,0,Own team,0,0
 19,2026-05-02,CS1-3,CS1,Customer service,0,Own team,0,0
-19,2026-05-02,CS1-4,CS1,Customer service,0,Own team,0,1
-19,2026-05-02,CS1-5,CS1,Customer service,1,Own team,0,0
+19,2026-05-02,CS1-4,CS1,Customer service,0,Own team,0,0
+19,2026-05-02,CS1-5,CS1,Customer service,1,Own team,1,1
 19,2026-05-02,CS1-6,CS1,Customer service,0,Own team,0,0
 19,2026-05-02,CS2-1,CS2,Customer service,0,Own team,0,0
 19,2026-05-02,CS2-2,CS2,Customer service,0,Own team,0,0
@@ -911,10 +911,10 @@ week,week_start,rep,team,role,referrals_brought_in,worked_by,submissions,approva
 19,2026-05-02,P3-4,P3,Partnership,1,Sales,0,0
 19,2026-05-02,P3-5,P3,Partnership,0,Sales,0,0
 19,2026-05-02,P3-6,P3,Partnership,0,Sales,0,0
-20,2026-05-09,CS1-1,CS1,Customer service,1,Own team,2,2
-20,2026-05-09,CS1-2,CS1,Customer service,1,Own team,0,0
+20,2026-05-09,CS1-1,CS1,Customer service,1,Own team,1,0
+20,2026-05-09,CS1-2,CS1,Customer service,1,Own team,2,1
 20,2026-05-09,CS1-3,CS1,Customer service,0,Own team,0,0
-20,2026-05-09,CS1-4,CS1,Customer service,0,Own team,0,0
+20,2026-05-09,CS1-4,CS1,Customer service,0,Own team,0,1
 20,2026-05-09,CS1-5,CS1,Customer service,0,Own team,0,0
 20,2026-05-09,CS1-6,CS1,Customer service,0,Own team,0,0
 20,2026-05-09,CS2-1,CS2,Customer service,0,Own team,0,0
@@ -960,8 +960,8 @@ week,week_start,rep,team,role,referrals_brought_in,worked_by,submissions,approva
 20,2026-05-09,P3-5,P3,Partnership,1,Sales,0,0
 20,2026-05-09,P3-6,P3,Partnership,0,Sales,0,0
 21,2026-05-16,CS1-1,CS1,Customer service,0,Own team,0,0
-21,2026-05-16,CS1-2,CS1,Customer service,0,Own team,0,0
-21,2026-05-16,CS1-3,CS1,Customer service,1,Own team,0,0
+21,2026-05-16,CS1-2,CS1,Customer service,0,Own team,0,1
+21,2026-05-16,CS1-3,CS1,Customer service,1,Own team,1,0
 21,2026-05-16,CS1-4,CS1,Customer service,0,Own team,0,0
 21,2026-05-16,CS1-5,CS1,Customer service,0,Own team,0,0
 21,2026-05-16,CS1-6,CS1,Customer service,1,Own team,0,0
@@ -1007,9 +1007,9 @@ week,week_start,rep,team,role,referrals_brought_in,worked_by,submissions,approva
 21,2026-05-16,P3-4,P3,Partnership,0,Sales,0,0
 21,2026-05-16,P3-5,P3,Partnership,0,Sales,0,0
 21,2026-05-16,P3-6,P3,Partnership,0,Sales,0,0
-22,2026-05-23,CS1-1,CS1,Customer service,0,Own team,0,1
+22,2026-05-23,CS1-1,CS1,Customer service,0,Own team,0,0
 22,2026-05-23,CS1-2,CS1,Customer service,0,Own team,0,0
-22,2026-05-23,CS1-3,CS1,Customer service,0,Own team,0,0
+22,2026-05-23,CS1-3,CS1,Customer service,0,Own team,0,1
 22,2026-05-23,CS1-4,CS1,Customer service,1,Own team,0,0
 22,2026-05-23,CS1-5,CS1,Customer service,0,Own team,0,0
 22,2026-05-23,CS1-6,CS1,Customer service,0,Own team,0,0
@@ -1055,15 +1055,15 @@ week,week_start,rep,team,role,referrals_brought_in,worked_by,submissions,approva
 22,2026-05-23,P3-4,P3,Partnership,0,Sales,0,0
 22,2026-05-23,P3-5,P3,Partnership,0,Sales,0,0
 22,2026-05-23,P3-6,P3,Partnership,0,Sales,0,0
-23,2026-05-30,CS1-1,CS1,Customer service,0,Own team,0,0
+23,2026-05-30,CS1-1,CS1,Customer service,0,Own team,0,1
 23,2026-05-30,CS1-2,CS1,Customer service,1,Own team,0,0
 23,2026-05-30,CS1-3,CS1,Customer service,0,Own team,0,0
 23,2026-05-30,CS1-4,CS1,Customer service,0,Own team,0,0
 23,2026-05-30,CS1-5,CS1,Customer service,0,Own team,0,0
-23,2026-05-30,CS1-6,CS1,Customer service,1,Own team,1,0
+23,2026-05-30,CS1-6,CS1,Customer service,1,Own team,0,0
 23,2026-05-30,CS2-1,CS2,Customer service,0,Own team,0,0
 23,2026-05-30,CS2-2,CS2,Customer service,0,Own team,0,0
-23,2026-05-30,CS2-3,CS2,Customer service,1,Own team,0,0
+23,2026-05-30,CS2-3,CS2,Customer service,1,Own team,1,0
 23,2026-05-30,CS2-4,CS2,Customer service,0,Own team,0,0
 23,2026-05-30,CS2-5,CS2,Customer service,1,Own team,0,0
 23,2026-05-30,CS2-6,CS2,Customer service,0,Own team,0,0
@@ -1202,10 +1202,10 @@ week,week_start,rep,team,role,referrals_brought_in,worked_by,submissions,approva
 26,2026-06-20,CS1-1,CS1,Customer service,0,Own team,0,0
 26,2026-06-20,CS1-2,CS1,Customer service,0,Own team,0,0
 26,2026-06-20,CS1-3,CS1,Customer service,1,Own team,0,0
-26,2026-06-20,CS1-4,CS1,Customer service,1,Own team,1,0
+26,2026-06-20,CS1-4,CS1,Customer service,1,Own team,0,0
 26,2026-06-20,CS1-5,CS1,Customer service,0,Own team,0,0
 26,2026-06-20,CS1-6,CS1,Customer service,0,Own team,0,0
-26,2026-06-20,CS2-1,CS2,Customer service,1,Own team,0,0
+26,2026-06-20,CS2-1,CS2,Customer service,1,Own team,1,0
 26,2026-06-20,CS2-2,CS2,Customer service,0,Own team,0,0
 26,2026-06-20,CS2-3,CS2,Customer service,1,Own team,0,0
 26,2026-06-20,CS2-4,CS2,Customer service,0,Own team,0,0
@@ -1253,7 +1253,7 @@ week,week_start,rep,team,role,referrals_brought_in,worked_by,submissions,approva
 27,2026-06-27,CS1-4,CS1,Customer service,0,Own team,0,0
 27,2026-06-27,CS1-5,CS1,Customer service,0,Own team,0,0
 27,2026-06-27,CS1-6,CS1,Customer service,0,Own team,0,0
-27,2026-06-27,CS2-1,CS2,Customer service,1,Own team,0,0
+27,2026-06-27,CS2-1,CS2,Customer service,1,Own team,0,1
 27,2026-06-27,CS2-2,CS2,Customer service,1,Own team,0,0
 27,2026-06-27,CS2-3,CS2,Customer service,0,Own team,0,0
 27,2026-06-27,CS2-4,CS2,Customer service,0,Own team,0,0
@@ -1392,7 +1392,7 @@ week,week_start,rep,team,role,referrals_brought_in,worked_by,submissions,approva
 29,2026-07-11,P3-5,P3,Partnership,0,Sales,0,0
 29,2026-07-11,P3-6,P3,Partnership,0,Sales,0,0
 30,2026-07-18,CS1-1,CS1,Customer service,0,Own team,0,0
-30,2026-07-18,CS1-2,CS1,Customer service,1,Own team,0,0
+30,2026-07-18,CS1-2,CS1,Customer service,1,Own team,1,0
 30,2026-07-18,CS1-3,CS1,Customer service,0,Own team,0,0
 30,2026-07-18,CS1-4,CS1,Customer service,0,Own team,0,0
 30,2026-07-18,CS1-5,CS1,Customer service,0,Own team,0,0
@@ -1512,8 +1512,8 @@ week,week_start,rep,team,role,referrals_brought_in,worked_by,submissions,approva
 32,2026-08-01,CS4-5,CS4,Customer service,0,Own team,0,0
 32,2026-08-01,CS4-6,CS4,Customer service,0,Own team,0,0
 32,2026-08-01,CS5-1,CS5,Customer service,0,Own team,0,0
-32,2026-08-01,CS5-2,CS5,Customer service,1,Own team,1,0
-32,2026-08-01,CS5-3,CS5,Customer service,1,Own team,0,0
+32,2026-08-01,CS5-2,CS5,Customer service,1,Own team,0,0
+32,2026-08-01,CS5-3,CS5,Customer service,1,Own team,1,0
 32,2026-08-01,CS5-4,CS5,Customer service,0,Own team,0,0
 32,2026-08-01,CS5-5,CS5,Customer service,0,Own team,0,0
 32,2026-08-01,CS5-6,CS5,Customer service,1,Own team,0,0
@@ -1549,8 +1549,8 @@ week,week_start,rep,team,role,referrals_brought_in,worked_by,submissions,approva
 33,2026-08-08,CS2-6,CS2,Customer service,1,Own team,1,0
 33,2026-08-08,CS3-1,CS3,Customer service,0,Own team,0,0
 33,2026-08-08,CS3-2,CS3,Customer service,0,Own team,0,0
-33,2026-08-08,CS3-3,CS3,Customer service,1,Own team,1,0
-33,2026-08-08,CS3-4,CS3,Customer service,1,Own team,0,0
+33,2026-08-08,CS3-3,CS3,Customer service,1,Own team,0,0
+33,2026-08-08,CS3-4,CS3,Customer service,1,Own team,1,0
 33,2026-08-08,CS3-5,CS3,Customer service,1,Own team,0,0
 33,2026-08-08,CS3-6,CS3,Customer service,0,Own team,0,0
 33,2026-08-08,CS4-1,CS4,Customer service,0,Own team,0,0
@@ -1596,15 +1596,15 @@ week,week_start,rep,team,role,referrals_brought_in,worked_by,submissions,approva
 34,2026-08-15,CS2-5,CS2,Customer service,0,Own team,0,0
 34,2026-08-15,CS2-6,CS2,Customer service,0,Own team,0,0
 34,2026-08-15,CS3-1,CS3,Customer service,0,Own team,0,0
-34,2026-08-15,CS3-2,CS3,Customer service,1,Own team,1,0
-34,2026-08-15,CS3-3,CS3,Customer service,0,Own team,0,1
+34,2026-08-15,CS3-2,CS3,Customer service,1,Own team,0,0
+34,2026-08-15,CS3-3,CS3,Customer service,0,Own team,0,0
 34,2026-08-15,CS3-4,CS3,Customer service,0,Own team,0,0
-34,2026-08-15,CS3-5,CS3,Customer service,1,Own team,0,0
+34,2026-08-15,CS3-5,CS3,Customer service,1,Own team,1,1
 34,2026-08-15,CS3-6,CS3,Customer service,0,Own team,0,0
-34,2026-08-15,CS4-1,CS4,Customer service,1,Own team,1,1
+34,2026-08-15,CS4-1,CS4,Customer service,1,Own team,0,0
 34,2026-08-15,CS4-2,CS4,Customer service,0,Own team,0,0
 34,2026-08-15,CS4-3,CS4,Customer service,0,Own team,0,0
-34,2026-08-15,CS4-4,CS4,Customer service,1,Own team,0,0
+34,2026-08-15,CS4-4,CS4,Customer service,1,Own team,1,1
 34,2026-08-15,CS4-5,CS4,Customer service,0,Own team,0,0
 34,2026-08-15,CS4-6,CS4,Customer service,0,Own team,0,0
 34,2026-08-15,CS5-1,CS5,Customer service,0,Own team,0,0
@@ -1636,7 +1636,7 @@ week,week_start,rep,team,role,referrals_brought_in,worked_by,submissions,approva
 35,2026-08-22,CS1-3,CS1,Customer service,0,Own team,0,0
 35,2026-08-22,CS1-4,CS1,Customer service,0,Own team,0,0
 35,2026-08-22,CS1-5,CS1,Customer service,0,Own team,0,0
-35,2026-08-22,CS1-6,CS1,Customer service,1,Own team,1,0
+35,2026-08-22,CS1-6,CS1,Customer service,1,Own team,0,0
 35,2026-08-22,CS2-1,CS2,Customer service,0,Own team,0,0
 35,2026-08-22,CS2-2,CS2,Customer service,0,Own team,0,0
 35,2026-08-22,CS2-3,CS2,Customer service,0,Own team,0,0
@@ -1646,13 +1646,13 @@ week,week_start,rep,team,role,referrals_brought_in,worked_by,submissions,approva
 35,2026-08-22,CS3-1,CS3,Customer service,0,Own team,0,0
 35,2026-08-22,CS3-2,CS3,Customer service,0,Own team,0,0
 35,2026-08-22,CS3-3,CS3,Customer service,0,Own team,0,0
-35,2026-08-22,CS3-4,CS3,Customer service,1,Own team,0,0
+35,2026-08-22,CS3-4,CS3,Customer service,1,Own team,1,0
 35,2026-08-22,CS3-5,CS3,Customer service,0,Own team,0,0
 35,2026-08-22,CS3-6,CS3,Customer service,0,Own team,0,0
-35,2026-08-22,CS4-1,CS4,Customer service,1,Own team,0,1
+35,2026-08-22,CS4-1,CS4,Customer service,1,Own team,0,0
 35,2026-08-22,CS4-2,CS4,Customer service,0,Own team,0,0
 35,2026-08-22,CS4-3,CS4,Customer service,0,Own team,0,0
-35,2026-08-22,CS4-4,CS4,Customer service,0,Own team,0,0
+35,2026-08-22,CS4-4,CS4,Customer service,0,Own team,0,1
 35,2026-08-22,CS4-5,CS4,Customer service,0,Own team,0,0
 35,2026-08-22,CS4-6,CS4,Customer service,1,Own team,1,0
 35,2026-08-22,CS5-1,CS5,Customer service,0,Own team,0,0
@@ -1728,14 +1728,14 @@ week,week_start,rep,team,role,referrals_brought_in,worked_by,submissions,approva
 36,2026-08-29,P3-5,P3,Partnership,0,Sales,0,0
 36,2026-08-29,P3-6,P3,Partnership,0,Sales,0,0
 37,2026-09-05,CS1-1,CS1,Customer service,0,Own team,0,0
-37,2026-09-05,CS1-2,CS1,Customer service,1,Own team,1,0
+37,2026-09-05,CS1-2,CS1,Customer service,1,Own team,0,0
 37,2026-09-05,CS1-3,CS1,Customer service,0,Own team,0,0
 37,2026-09-05,CS1-4,CS1,Customer service,0,Own team,0,0
 37,2026-09-05,CS1-5,CS1,Customer service,0,Own team,0,1
 37,2026-09-05,CS1-6,CS1,Customer service,0,Own team,0,0
 37,2026-09-05,CS2-1,CS2,Customer service,0,Own team,0,0
 37,2026-09-05,CS2-2,CS2,Customer service,0,Own team,0,0
-37,2026-09-05,CS2-3,CS2,Customer service,1,Own team,1,0
+37,2026-09-05,CS2-3,CS2,Customer service,1,Own team,1,1
 37,2026-09-05,CS2-4,CS2,Customer service,0,Own team,0,0
 37,2026-09-05,CS2-5,CS2,Customer service,0,Own team,0,0
 37,2026-09-05,CS2-6,CS2,Customer service,0,Own team,0,0
@@ -1743,7 +1743,7 @@ week,week_start,rep,team,role,referrals_brought_in,worked_by,submissions,approva
 37,2026-09-05,CS3-2,CS3,Customer service,0,Own team,0,0
 37,2026-09-05,CS3-3,CS3,Customer service,0,Own team,0,0
 37,2026-09-05,CS3-4,CS3,Customer service,0,Own team,0,0
-37,2026-09-05,CS3-5,CS3,Customer service,1,Own team,0,0
+37,2026-09-05,CS3-5,CS3,Customer service,1,Own team,1,0
 37,2026-09-05,CS3-6,CS3,Customer service,0,Own team,0,0
 37,2026-09-05,CS4-1,CS4,Customer service,0,Own team,0,0
 37,2026-09-05,CS4-2,CS4,Customer service,0,Own team,0,0
@@ -1783,7 +1783,7 @@ week,week_start,rep,team,role,referrals_brought_in,worked_by,submissions,approva
 38,2026-09-12,CS1-6,CS1,Customer service,0,Own team,0,0
 38,2026-09-12,CS2-1,CS2,Customer service,0,Own team,0,0
 38,2026-09-12,CS2-2,CS2,Customer service,1,Own team,0,0
-38,2026-09-12,CS2-3,CS2,Customer service,0,Own team,0,1
+38,2026-09-12,CS2-3,CS2,Customer service,0,Own team,0,0
 38,2026-09-12,CS2-4,CS2,Customer service,0,Own team,0,0
 38,2026-09-12,CS2-5,CS2,Customer service,0,Own team,0,0
 38,2026-09-12,CS2-6,CS2,Customer service,1,Own team,0,0
@@ -1791,7 +1791,7 @@ week,week_start,rep,team,role,referrals_brought_in,worked_by,submissions,approva
 38,2026-09-12,CS3-2,CS3,Customer service,0,Own team,0,0
 38,2026-09-12,CS3-3,CS3,Customer service,0,Own team,0,0
 38,2026-09-12,CS3-4,CS3,Customer service,0,Own team,0,0
-38,2026-09-12,CS3-5,CS3,Customer service,0,Own team,0,0
+38,2026-09-12,CS3-5,CS3,Customer service,0,Own team,0,1
 38,2026-09-12,CS3-6,CS3,Customer service,0,Own team,0,0
 38,2026-09-12,CS4-1,CS4,Customer service,0,Own team,0,0
 38,2026-09-12,CS4-2,CS4,Customer service,0,Own team,0,0
@@ -1879,7 +1879,7 @@ week,week_start,rep,team,role,referrals_brought_in,worked_by,submissions,approva
 40,2026-09-26,CS1-6,CS1,Customer service,0,Own team,0,0
 40,2026-09-26,CS2-1,CS2,Customer service,0,Own team,0,0
 40,2026-09-26,CS2-2,CS2,Customer service,0,Own team,0,0
-40,2026-09-26,CS2-3,CS2,Customer service,0,Own team,0,0
+40,2026-09-26,CS2-3,CS2,Customer service,0,Own team,0,1
 40,2026-09-26,CS2-4,CS2,Customer service,1,Own team,0,0
 40,2026-09-26,CS2-5,CS2,Customer service,0,Own team,0,0
 40,2026-09-26,CS2-6,CS2,Customer service,0,Own team,0,0
@@ -2118,7 +2118,7 @@ week,week_start,rep,team,role,referrals_brought_in,worked_by,submissions,approva
 45,2026-10-31,CS1-5,CS1,Customer service,0,Own team,0,0
 45,2026-10-31,CS1-6,CS1,Customer service,0,Own team,0,0
 45,2026-10-31,CS2-1,CS2,Customer service,0,Own team,0,0
-45,2026-10-31,CS2-2,CS2,Customer service,1,Own team,0,0
+45,2026-10-31,CS2-2,CS2,Customer service,1,Own team,0,1
 45,2026-10-31,CS2-3,CS2,Customer service,0,Own team,0,0
 45,2026-10-31,CS2-4,CS2,Customer service,0,Own team,0,0
 45,2026-10-31,CS2-5,CS2,Customer service,0,Own team,0,0
@@ -2166,7 +2166,7 @@ week,week_start,rep,team,role,referrals_brought_in,worked_by,submissions,approva
 46,2026-11-07,CS1-5,CS1,Customer service,0,Own team,0,0
 46,2026-11-07,CS1-6,CS1,Customer service,1,Own team,0,0
 46,2026-11-07,CS2-1,CS2,Customer service,0,Own team,0,0
-46,2026-11-07,CS2-2,CS2,Customer service,0,Own team,0,0
+46,2026-11-07,CS2-2,CS2,Customer service,0,Own team,0,1
 46,2026-11-07,CS2-3,CS2,Customer service,0,Own team,0,0
 46,2026-11-07,CS2-4,CS2,Customer service,0,Own team,0,0
 46,2026-11-07,CS2-5,CS2,Customer service,0,Own team,0,0
@@ -2217,7 +2217,7 @@ week,week_start,rep,team,role,referrals_brought_in,worked_by,submissions,approva
 47,2026-11-14,CS2-2,CS2,Customer service,0,Own team,0,0
 47,2026-11-14,CS2-3,CS2,Customer service,0,Own team,0,0
 47,2026-11-14,CS2-4,CS2,Customer service,0,Own team,0,0
-47,2026-11-14,CS2-5,CS2,Customer service,2,Own team,1,0
+47,2026-11-14,CS2-5,CS2,Customer service,2,Own team,1,1
 47,2026-11-14,CS2-6,CS2,Customer service,0,Own team,0,0
 47,2026-11-14,CS3-1,CS3,Customer service,0,Own team,0,0
 47,2026-11-14,CS3-2,CS3,Customer service,0,Own team,0,0
@@ -2409,9 +2409,9 @@ week,week_start,rep,team,role,referrals_brought_in,worked_by,submissions,approva
 51,2026-12-12,CS2-2,CS2,Customer service,0,Own team,0,0
 51,2026-12-12,CS2-3,CS2,Customer service,1,Own team,0,0
 51,2026-12-12,CS2-4,CS2,Customer service,0,Own team,0,0
-51,2026-12-12,CS2-5,CS2,Customer service,1,Own team,1,0
+51,2026-12-12,CS2-5,CS2,Customer service,1,Own team,0,0
 51,2026-12-12,CS2-6,CS2,Customer service,0,Own team,0,0
-51,2026-12-12,CS3-1,CS3,Customer service,1,Own team,0,0
+51,2026-12-12,CS3-1,CS3,Customer service,1,Own team,1,0
 51,2026-12-12,CS3-2,CS3,Customer service,0,Own team,0,0
 51,2026-12-12,CS3-3,CS3,Customer service,1,Own team,0,0
 51,2026-12-12,CS3-4,CS3,Customer service,1,Own team,0,0
@@ -2453,9 +2453,9 @@ week,week_start,rep,team,role,referrals_brought_in,worked_by,submissions,approva
 52,2026-12-19,CS1-4,CS1,Customer service,0,Own team,0,1
 52,2026-12-19,CS1-5,CS1,Customer service,0,Own team,0,0
 52,2026-12-19,CS1-6,CS1,Customer service,1,Own team,1,0
-52,2026-12-19,CS2-1,CS2,Customer service,1,Own team,1,1
+52,2026-12-19,CS2-1,CS2,Customer service,1,Own team,0,0
 52,2026-12-19,CS2-2,CS2,Customer service,0,Own team,0,0
-52,2026-12-19,CS2-3,CS2,Customer service,0,Own team,0,0
+52,2026-12-19,CS2-3,CS2,Customer service,0,Own team,0,1
 52,2026-12-19,CS2-4,CS2,Customer service,0,Own team,0,0
 52,2026-12-19,CS2-5,CS2,Customer service,0,Own team,0,0
 52,2026-12-19,CS2-6,CS2,Customer service,0,Own team,0,0
@@ -2472,7 +2472,7 @@ week,week_start,rep,team,role,referrals_brought_in,worked_by,submissions,approva
 52,2026-12-19,CS4-5,CS4,Customer service,0,Own team,0,0
 52,2026-12-19,CS4-6,CS4,Customer service,0,Own team,0,0
 52,2026-12-19,CS5-1,CS5,Customer service,0,Own team,0,0
-52,2026-12-19,CS5-2,CS5,Customer service,1,Own team,0,0
+52,2026-12-19,CS5-2,CS5,Customer service,1,Own team,1,0
 52,2026-12-19,CS5-3,CS5,Customer service,1,Own team,0,0
 52,2026-12-19,CS5-4,CS5,Customer service,0,Own team,0,0
 52,2026-12-19,CS5-5,CS5,Customer service,0,Own team,0,0

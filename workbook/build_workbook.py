@@ -57,7 +57,7 @@ lines = [
  ('', False, 11),
  ('Tabs', True, 13),
  ('Inputs · Shares (sample) · Layers (sample) · Daily · TLD Spend · TLD Leads · TLD Submissions · TLD Approvals · TLX Spend · TLX Leads · TLX Submissions ·', False, 11),
- ('TLX Approvals · Quarters & months · Actuals · Forecast vs actual · In-week vs total', False, 11),
+ ('TLX Approvals · Quarters & months · Actuals · Forecast vs actual · In-week vs total · SOAR (2026, the sales reps)', False, 11),
  ('', False, 11),
  ('Weeks run Saturday to Friday. Week 1 holds Friday, January 1, 2027 alone; week 2 starts Saturday, January 2. Quarters are the calendar\'s.', False, 11),
  ('Broad Eye Solutions · powerlawperformance.com · MIT license', False, 10)]
@@ -376,6 +376,74 @@ note(iw, yr + 2, 'Both reads add up to the same year. Sales reports from what oc
 iw.freeze_panes = 'D7'; iw.column_dimensions['A'].width = 7; iw.column_dimensions['B'].width = 9
 for j in range(3, 16): iw.column_dimensions[L(j)].width = 13
 
-for t in wb.worksheets: t.sheet_properties.tabColor = {'Inputs': 'F2C14E', 'Actuals': 'F2C14E'}.get(t.title, None)
+# ---------------------------------------------------------------- SOAR (the 2026 people's book)
+# Sales Over Average Rep, as "Close Rate Is Sales' Batting Average. SOAR Is Its VORP." builds it: each rep's leads by layer,
+# times the floor's close rate on each layer, added up, is what the average rep would have closed on those leads.
+RL = [r for r in csv.DictReader(open(os.path.join(ROOT, 'data', 'sample', 'reps_layers_2026.csv'))) if r['rep'].startswith('Rep ')]
+SREPS = sorted({r['rep'] for r in RL})
+SLAY = ['meta', 'google', 'web', 'list', 'nb', 'call_site', 'call_ads', 'call_main', 'znaa', 'events', 'partner_ref', 'manual']
+SNAME = dict(LN, partner_ref='Partner referrals', manual='Manual entries')
+SL_, SW_ = {}, {}
+for r in RL:
+    k = (r['rep'], r['layer']); SL_[k] = SL_.get(k, 0) + int(r['leads']); SW_[k] = SW_.get(k, 0) + int(r['closed_won'])
+so = sheet('SOAR')
+note(so, 1, 'SOAR: Sales Over Average Rep (the 2026 people\'s book, the 8 sales reps)', bold=True, size=14, color=NAVY)
+note(so, 2, 'Each rep\'s leads by layer, times the floor\'s close rate on each layer, added up: what the average rep would have closed on those leads. SOAR = closed won minus that; the score = SOAR / expected.', color='5B6B8C')
+note(so, 3, 'Yellow: the sample year (each lead counted for the first rep it was assigned to). Paste your own reps and layers over it; every other cell follows.', color='5B6B8C')
+NC = len(SLAY); CT = 2 + NC                                     # layer columns B.., total column after them
+def grid_head(r, title):
+    note(so, r, title, bold=True, size=12, color=NAVY); head(so, r + 1, ['Rep'] + [SNAME[k] for k in SLAY] + ['Total']); so.row_dimensions[r + 1].height = 32
+def floor_row(r, r0, r1, fmt):
+    so.cell(r, 1, 'Floor').font = Font(bold=True)
+    for j in range(2, CT + 1):
+        x = so.cell(r, j, f'=SUM({L(j)}{r0}:{L(j)}{r1})'); x.number_format = fmt; x.font = Font(bold=True); x.fill = FILL_TOT; x.border = B_TOP
+blocks = {}
+r = 5
+for key, title, src in (('leads', '1. Leads, by the first rep assigned and layer', SL_), ('won', '2. Closed won, by rep and layer', SW_)):
+    grid_head(r, title); r0 = r + 2
+    for i, rep in enumerate(SREPS):
+        rr = r0 + i; so.cell(rr, 1, rep)
+        for j, k in enumerate(SLAY, 2):
+            x = so.cell(rr, j, src.get((rep, k), 0)); x.fill = FILL_IN; x.font = F_IN; x.number_format = INT
+        x = so.cell(rr, CT, f'=SUM(B{rr}:{L(CT - 1)}{rr})'); x.number_format = INT
+    r1 = r0 + len(SREPS) - 1; floor_row(r1 + 1, r0, r1, INT); blocks[key] = (r0, r1, r1 + 1); r = r1 + 4
+note(so, r, '3. The floor\'s close rate on each layer (the baseline)', bold=True, size=12, color=NAVY)
+head(so, r + 1, [''] + [SNAME[k] for k in SLAY] + ['Floor']); so.row_dimensions[r + 1].height = 32
+RATE_R = r + 2; so.cell(RATE_R, 1, 'Close rate').font = Font(bold=True)
+for j in range(2, CT + 1):
+    x = so.cell(RATE_R, j, f'=IFERROR({L(j)}{blocks["won"][2]}/{L(j)}{blocks["leads"][2]},0)'); x.number_format = PCT
+r = RATE_R + 3
+grid_head(r, '4. Expected closed won: each rep\'s leads on a layer times the floor\'s close rate on it'); e0 = r + 2
+for i, rep in enumerate(SREPS):
+    rr = e0 + i; lr = blocks['leads'][0] + i; so.cell(rr, 1, rep)
+    for j in range(2, CT):
+        x = so.cell(rr, j, f'={L(j)}{lr}*{L(j)}${RATE_R}'); x.number_format = NUM
+    x = so.cell(rr, CT, f'=SUM(B{rr}:{L(CT - 1)}{rr})'); x.number_format = NUM
+e1 = e0 + len(SREPS) - 1; floor_row(e1 + 1, e0, e1, NUM)
+r = e1 + 4
+note(so, r, '5. SOAR: closed won against the average rep on the same leads', bold=True, size=12, color=NAVY)
+head(so, r + 1, ['Rep', 'Leads', 'Closed won', 'Close rate', 'Expected', 'SOAR', 'Score', 'Rank on close rate', 'Rank on SOAR']); so.row_dimensions[r + 1].height = 32
+s0 = r + 2; s1 = s0 + len(SREPS) - 1
+for i, rep in enumerate(SREPS):
+    rr = s0 + i; so.cell(rr, 1, rep)
+    so.cell(rr, 2, f'={L(CT)}{blocks["leads"][0] + i}').number_format = INT
+    so.cell(rr, 3, f'={L(CT)}{blocks["won"][0] + i}').number_format = INT
+    so.cell(rr, 4, f'=IFERROR(C{rr}/B{rr},0)').number_format = PCT
+    so.cell(rr, 5, f'={L(CT)}{e0 + i}').number_format = NUM
+    so.cell(rr, 6, f'=C{rr}-E{rr}').number_format = '+#,##0.0;-#,##0.0;0.0'
+    so.cell(rr, 7, f'=IFERROR(F{rr}/E{rr},0)').number_format = '+0.0%;-0.0%;0.0%'
+    so.cell(rr, 8, f'=RANK(D{rr},$D${s0}:$D${s1})'); so.cell(rr, 9, f'=RANK(G{rr},$G${s0}:$G${s1})')
+fr = s1 + 1; so.cell(fr, 1, 'Floor').font = Font(bold=True)
+for j, fmt in ((2, INT), (3, INT), (5, NUM), (6, '+#,##0.0;-#,##0.0;0.0')):
+    x = so.cell(fr, j, f'=SUM({L(j)}{s0}:{L(j)}{s1})'); x.number_format = fmt; x.font = Font(bold=True); x.fill = FILL_TOT; x.border = B_TOP
+x = so.cell(fr, 4, f'=IFERROR(C{fr}/B{fr},0)'); x.number_format = PCT; x.font = Font(bold=True); x.fill = FILL_TOT; x.border = B_TOP
+so.cell(fr + 1, 1, 'Check: expected adds up to the floor\'s closed won (should be 0)')
+so.cell(fr + 1, 5, f'=ROUND(E{fr}-C{fr},6)').number_format = NUM
+note(so, fr + 3, 'A score above zero: the rep closes more than the floor would have on the same leads. Below zero, fewer. Close rate counts the leads; SOAR counts the rep.', color='5B6B8C')
+so.freeze_panes = 'B5'; so.column_dimensions['A'].width = 16
+for j in range(2, CT + 1): so.column_dimensions[L(j)].width = 12
+name('SOAR_TABLE', f"SOAR!$A${s0}:$I${s1}")
+
+for t in wb.worksheets: t.sheet_properties.tabColor = {'Inputs': 'F2C14E', 'Actuals': 'F2C14E', 'SOAR': '2B8047'}.get(t.title, None)
 wb.calculation.fullCalcOnLoad = True
 wb.save(OUT); print('wrote', OUT)

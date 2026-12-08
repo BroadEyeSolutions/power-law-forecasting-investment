@@ -14,7 +14,7 @@ The article takes a year's marketing forecast (spend, leads, submissions and app
 | `data/sample/actuals_2026.csv` | The same 2026 book from the marketing side: every day of 2026 by lead type, with spend, leads, submissions and closed won. Added up by source and week it matches `reps_layers_2026.csv` exactly, so the marketing and sales views run on one set of numbers. |
 | `templates/` | Empty CSVs with the column names: `shares.csv` and `layers.csv` for your own shares, `actuals.csv` for your daily actuals. |
 | `expected/article_numbers.csv` | The numbers the article prints, for the check. |
-| `check_workbook.py` | Recalculates the workbook (LibreOffice) and checks it against the article, then doubles every input and checks that every number doubles. Then checks the 2026 book both ways: each source's week by day (marketing) against the same week by rep (sales), each rep's week against `reps_2026.csv`, and the year's totals, rates and costs from both sides. |
+| `check_workbook.py` | Recalculates the workbook (LibreOffice) and checks it against the article, then doubles every input and checks that every number doubles. Then checks the 2026 book both ways, and the SOAR tab against the same math done from the 2026 people's book: each source's week by day (marketing) against the same week by rep (sales), each rep's week against `reps_2026.csv`, and the year's totals, rates and costs from both sides. |
 | `workbook/build_workbook.py` | Builds the workbook from `data/sample/`. Swap in your own shares and run it again. |
 | `AI_INSTRUCTIONS.md` | Start here if you're handing this to an AI. Also copied as `AGENTS.md` and `CLAUDE.md`. |
 | `METHOD.md` | How every number in the workbook is made. |
@@ -35,6 +35,7 @@ The article takes a year's marketing forecast (spend, leads, submissions and app
 | **Actuals** | Paste your daily actuals here as each day closes. |
 | **Forecast vs actual** | Forecast, Actual, Difference and % of forecast for every stage, by week, and by day of week for the quarter you pick on Inputs. |
 | **In-week vs total** | Each week's what occurred against what happened: by the week's end, 4 weeks on, 12 weeks on and every lead counted. |
+| **SOAR** | Sales Over Average Rep, on the 2026 people's book: each sales rep's leads and closed won by layer, the floor's close rate on each layer, what the average rep would have closed on each rep's leads, and each rep's SOAR and score. Paste your own reps over the yellow cells. |
 
 Weeks run Saturday to Friday. Week 1 holds Friday, January 1, 2027 alone, and week 2 starts on Saturday, January 2.
 
